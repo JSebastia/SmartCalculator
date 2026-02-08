@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/calculoTrianguloCSS.css">
+        <link rel="stylesheet" href="./styles/EnacabezadoSmartCalculator.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+        
+
+    </head>
+    <body>
+
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" id="inicioCasa" href="index.html">Inicio</a></li>
+            
+                        <li><a class="inicio" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="caluloRombo.html">Rombo</a>
+                                    <a class="figuraCirculo" href="calculoCirculo.html">Circulo</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio" href="">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+        </header>
+
+        <div id="tittleTriangulo">
+                    
+            <p id="trianguloTitulo">Triangulo</p>
+
+        </div>
+
+        <section class="definicionDelTriangulo">
+            <div class="definicionTriangulo">
+                <img class="imgTriangulo" src="./assets/imagenTriangulo.jpg">
+                <p id="definicion"><strong id="definicionNegrita">Definición: </strong>Figura Geometrica plana que se compone a partir de tres lados, que dan origen a tres vertices y tres angulos internos. Cuenta con un valor de altura que parte desde el vertice mas alto hasta la base, cuya base es el segmento donde se posa el Triangulo.</p>
+
+            </div>
+
+        </section>
+
+        <div class="informacionCalculos">
+            <p class="informacion">En este apartado podras calcular el area y el perimetro del <strong id="negritaTriangulo">Triangulo</strong>. Asi como tambien poder leer una breve Explicación sobre como hacer el calculo.</p>
+        </div>
+
+        <section class="calculosTriangulo">
+
+            <h1>¿Que calculo deceas Realizar?</h1>
+            <button class="botonArea">Area</button>
+            <button class="botonPerimetro">Perimetro</button>
+            <div class="texto">
+                <p id="texto"></p>
+            </div>
+            
+            <input class="inputAltura" placeholder="Altura =">
+            <input class="inputBase" placeholder="Base =">
+            <button class="calcular">Calcular</button>
+            <p class="resultado">=</p>
+
+            <div class="h33">
+
+                <h3>Explicación :</h3>
+                
+            </div>
+
+            <div class="explicacion">
+
+                <p class="linea1">Ingrese algún valor para calcular.</p>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <div class="contenidoFooter">
+
+                <ul>
+                    <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                    <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                   
+                </ul>
+                <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+
+            </div>
+            
+            
+
+        </footer>
+
+        <script src="./scripts/calculoTrianguloJS.js"></script>
+        <script src="./scripts/FuncionesFigurasJS.js"></script>
+
+    </body>
+</html>

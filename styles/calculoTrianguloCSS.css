@@ -1,0 +1,309 @@
+/*Edicion CSS (calculosTriangulo)----> <section>*/
+
+#tittleTriangulo{
+    width: 80%;
+    margin: 20px auto 10px auto;
+    border-bottom: 3px solid #e5e7e9;
+    padding: 0 0 5px 20px;
+}
+
+#trianguloTitulo{
+    font-size: 32px;
+    background-color: #e5e7e9;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 15px;
+
+}
+
+.definicionDelTriangulo{
+
+    width: 80%;
+    margin: 10px auto 10px auto;
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+.definicionTriangulo{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;  
+}
+
+#titleTriangulo{
+    font-size: 28px;
+}
+
+.imgTriangulo{
+    margin: 20px 0;
+}
+
+#definicion{
+    font-size: 23px;
+    text-align: left;
+    line-height: 30px;
+}
+
+#definicionNegrita{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.informacionCalculos{
+    width: 80%;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.informacion{
+    font-size: 20px;
+    color:#004aad;
+    line-height: 30px;
+}
+
+#negritaTriangulo{
+    font-weight: bold;
+}
+
+.calculosTriangulo{
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 0 3px #888888;
+    padding: 20px;
+    border-radius: 25px;
+}
+
+h1{
+    font-size: 30px;
+    margin: 0 0 40px 0;
+}
+
+.botonArea, .botonPerimetro{
+    background: white;
+    padding: 8px 10px;
+    font-size: 25px;
+    border: 1px solid white;
+    border-radius: 15px;
+    margin: 0 20px 20px 20px;
+    color: #424949 ;
+    cursor: pointer;
+    box-shadow: 0px 0px 3px #888888; 
+}
+
+.botonArea:hover{
+    background-color: #808B96;
+    transition: 0.5s;
+   
+} 
+
+.botonArea:active{
+    border:1px solid black;
+    box-shadow: 0px 0px 5px black;
+    transition: 0.2s;
+}
+
+.botonPerimetro:hover{
+    background-color: #808B96;
+    transition: 0.5s;
+}
+
+.botonPerimetro:active{
+    border:1px solid black;
+    box-shadow: 0px 0px 5px black;
+    transition: 0.2s;
+}
+
+#texto{
+    font-size: 23px;
+    padding:  0 0 0 10px;
+    line-height: 30px;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.inputAltura{
+    font-size: 25px;
+    border: none;
+    background: #e5e7e9;
+    padding: 10px 10px 10px 20px;
+    border-radius: 15px;
+    margin: 20px 0 ;
+}
+
+.inputBase{
+    font-size: 25px;
+    border: none;
+    background: #e5e7e9;
+    padding: 10px 10px 10px 20px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.calcular{
+    border: none;
+    font-size: 25px;
+    background-color: #004aad;
+    padding: 10px 12px;
+    color: white;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.resultado{
+    width: 33%;
+    margin: 0 auto 50px auto;
+    text-align: left;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px 5px 5px 10px;
+}
+
+.h33{
+    width: 88%;
+    margin: 40px auto 5px auto;
+    text-align: left;
+}
+
+h3{ 
+    display: inline-block;   
+    font-size: 25px;;
+    background-color: #004aad;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 15px;  
+   
+}
+
+.explicacion{
+    font-size: 23px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 30px;
+    border-top: 2px solid #004aad;
+    padding: 20px 0 0 20px;
+   
+}
+
+.linea1, .linea2, .linea3, .linea4{
+    text-align: left;
+}
+
+.linea2{
+    line-height: 35px;
+}
+
+.formula1{
+    text-align: center;
+    margin: 30px 0;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+
+.formula2{
+    text-align: center;
+    margin: 30px 0 20px 0;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.formula3{
+    text-align: center;
+    margin: 0 0 30px 0;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.divFormula4{
+    text-align: center;
+    margin: 30px 0 20px 0;
+}
+
+.formula4{
+    display: inline-block;
+    font-weight: bold;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.flecha1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #004aad;
+    margin: 0 25px 0 25px;
+    display: inline-block;
+}
+
+.divFormula5{
+    text-align: center;
+    margin: 20px 0 30px 0;
+}
+
+.formula5{
+    display: inline-block;
+    font-weight: bold;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.flecha2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #004aad;
+    margin: 0 25px 0 25px;
+    display: inline-block;
+}
+
+.explicacionFormula4, .explicacionFormula5{
+    padding: 5px 10px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0px 0px 5px #888888;
+}
+
+.formula6{
+    text-align: center;
+    margin: 20px 0;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.formula1, .formula2, .formula3, .formula4, .formula5, .formula6{
+  
+    font-size: 25px;
+ 
+}
+
+
+.colorErrorTexto{
+    color:  #E74C3C ;
+   
+    border-left: 5px solid #E74C3C;
+}
+
+.border{
+    border-left: 5px solid #004aad;
+}

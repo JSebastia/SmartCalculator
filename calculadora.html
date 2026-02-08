@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/calculadoraEdicion.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+    </head>
+    <body>
+
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" href="index.html">Inicio</a></li>
+                        <li><a class="inicio" id="calculadoraCasa" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoFiguras/calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoFiguras/calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoFiguras/calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="calculoFiguras/caluloRombo.html">Rombo</a>
+                                    <div>
+                                        <a class="figuraCirculo" href="#">Circulo</a>
+                                    </div>
+                                    
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio"  href="#">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+            
+        </header>
+
+        <main>
+
+            <section class="fondoBotones">
+                
+                <div class="centrarCalculadora">
+                    <div class="fondo">
+                        <div class="entradaPorUsuario">
+                            <input class="numeroDeEntrada">
+                            <input class="operacionCalculada" placeholder="0">                     
+                        </div>
+                    </div>
+                    <table class="botonesCalculadora">
+                        <thead>
+                            <tr> 
+                                <th><button class="parentesisIz" id="botones">(</button></th>
+                                <th><button class="parentesisDe" id="botones">)</button></th>
+                                <th><button class="num7" id="numeros">7</button></th>
+                                <th><button class="num8" id="numeros">8</button></th>
+                                <th><button class="num9" id="numeros">9</button></th>
+                                <th><button class="suma" id="botones">+</button></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><button class="raizCuadrada" id="botones">√</button></td>
+                                <td><button class="sin" id="botones">sin</button></td>
+                                <td><button class="num4" id="numeros">4</button></td>
+                                <td><button class="num5" id="numeros">5</button></td>
+                                <td><button class="num6" id="numeros">6</button></td>
+                                <td><button class="resta" id="botones">-</button></td>               
+                            </tr>
+                            <tr>
+                                <td><button class="cos" id="botones">cos</button></td>
+                                <td><button class="tan" id="botones">tan</button></td>
+                                <td><button class="num1" id="numeros">1</button></td>
+                                <td><button class="num2" id="numeros">2</button></td>
+                                <td><button class="num3" id="numeros">3</button></td>
+                                <td><button class="division" id="botones"></button></td>              
+                            </tr>
+                            <tr>
+                                <td><button class="elevado" id="botones">x2</button></td>
+                                <td><button class="borrador" id="botones">c</button></td>
+                                <td><button class="punto" id="botones">.</button></td>
+                                <td><button class="num0" id="numeros">0</button></td>
+                                <td><button class="igual" id="botonIgual">=</button></td>
+                                <td><button class="multiplicacion" id="botones">x</button></td>                  
+                            </tr>
+                        </tbody>                            
+                    </table>
+                </div>              
+            </section>
+
+
+
+            <footer>
+
+                <div class="contenidoFooter">
+    
+                    <ul>
+                        <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                        <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                       
+                    </ul>
+                    <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+    
+                </div>
+                
+            </footer>
+
+            <script src="./scripts/ejecucionCalculadora.js"></script>
+
+            
+
+
+        </main>
+
+    </body>
+</html>

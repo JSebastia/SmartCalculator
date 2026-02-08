@@ -1,0 +1,331 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    padding: 20px 10px 15px 10px;
+    box-shadow: 1px 1px 5px #888888;
+}
+
+.caja{
+    text-align: center;
+}
+
+.logo{
+    display: inline-block;
+    margin: 0 40px 0 0;
+}
+
+.imgLogo{
+    width: 350px;
+}
+
+
+.caja li{
+    margin: 0 30px 0 0;
+    display: inline;
+}
+
+nav{
+    display: inline-block;
+}
+
+.caja a{
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+#inicioCasa{
+    background-color: #566573;
+    color: white;
+}
+
+.inicio{
+    text-decoration: none;
+    color: black;
+}
+
+
+nav .inicio{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 3px #888888;
+}
+
+nav .inicio:hover{
+    
+    background-color: #566573;
+    color: white;
+
+}
+
+
+
+.calculosFiguras{
+    font-size: 23px;
+    border: none;
+    background-color: white;
+    padding: 8px 10px 10px 10px;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.calculosFiguras::after{
+    content: "⮟";
+    padding: 0 0 0 5px;
+}
+
+.calculosFiguras:hover{
+    color: white;
+    cursor: pointer;
+    background-color: #566573;
+
+}
+
+
+.dropdown{
+    display: inline-block;
+    position: relative;
+}
+
+.dropdownContent{
+    text-align: left;
+    display: none;
+    position: absolute;
+    width: 100%;
+    overflow: auto;
+    box-shadow: 0px 0px 5px #888888;
+    background-color: white;
+    border-radius: 0 0 20px 20px;
+  
+}
+
+.dropdown:hover .dropdownContent{
+    display: block;
+
+}
+
+.dropdownContent a{
+    padding: 8px 0 8px 20px;
+    display: block;
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+
+.dropdownContent a:hover{
+
+    color: white;
+    background-color: #808B96;
+}
+
+
+.figuraCuadrado::before{
+    content: "□";
+    font-size: 45px;
+    padding: 0 15px 0 0;
+}
+
+.figuraRectangulo::before{
+    content: "▭";
+    font-size: 30px;
+    padding: 0 15px 0 0;
+
+}
+
+.figuraTriangulo::before{
+
+    content: "△";
+    font-size: 35px;
+    padding: 0 15px 0 0;
+
+}
+
+.figuraTrapecio::before{
+    content: "⏢";
+    font-size: 35px;
+    padding: 0 15px 0 0;
+
+}
+
+.figuraRombo::before{
+    content: "◇";
+    font-size: 40px;
+    padding: 0 15px 0 0;
+    
+
+}
+
+.figuraCirculo::before{
+    content: "◯";
+    font-size: 25px;
+    padding: 0 15px 0 0;
+    font-weight: bolder;
+}
+
+/*Edicion CSS (botonesConversiones)---> <section>*/
+
+.h1Titulo{
+    margin: 30px auto;
+    text-align: center;
+}
+
+h1{
+    
+    font-size: 28px;
+    display: inline-block;
+    padding:10px 15px;
+    border-radius: 15px;
+}
+
+
+.botonesConversiones{
+    text-align: center;
+    background-color: aliceblue;
+    padding: 20px 0;
+}
+
+.gradosCelsius-Fahrenheit, .pulgadas-Centimetros, .metros-Kilometros{
+    padding: 10px;
+    font-size: 20px;
+    color: #004aad;
+    border: 2px solid white;
+    margin: 0 15px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 3px #888888;
+    transition: 0.5s;
+    
+}
+
+.gradosCelsius-Fahrenheit:hover{
+    
+    background-color: #ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+    
+}
+
+.edicionCSSclickJavaScript{
+    color: #515A5A  ;
+    border: 2px solid #515A5A;
+}
+
+.pulgadas-Centimetros:hover{
+    
+    background-color: #ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+    
+}
+
+.metros-Kilometros:hover{
+    background-color: #ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+}
+    
+
+
+.milimetros-Centimetros, .libras-Kilogramos, .litros-Gramos{
+    padding: 10px;
+    font-size: 20px;
+    color: #004aad;
+    border: 2px solid white;
+    margin: 30px 15px 0;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 3px #888888;
+    transition: 0.5s;
+}
+
+.milimetros-Centimetros:hover{
+
+    background-color: #ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+    
+    
+}
+
+.libras-Kilogramos:hover{
+
+    background-color: #ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+    
+    
+}
+
+.litros-Gramos:hover{
+
+    background-color:#ECF0F1;
+    cursor: pointer;
+    border: 2px solid #ECF0F1;
+    
+}
+
+h2{
+    text-align: center;
+    margin: 30px 0 0 0;
+    font-size: 20px;
+}
+
+.calculoConversiones{
+    text-align: center;
+    width: 80%;
+    margin: 30px auto;
+    border-radius: 40px;
+    box-shadow: 0px 0px 2px #888888;
+    padding: 20px;
+}
+
+.informacionConvertidor{
+    font-size: 23px;
+    font-weight: bold;
+    margin: 10px 0 20px 0;
+}
+
+.datoAconvertir{
+    font-size: 25px;
+    border: none;
+    background-color: #e5e7e9;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.cambiarConvertidor{
+    padding: 5px 5px 0 5px;
+    background-color: white;
+    border: none;
+    margin: 0 5px 0 5px;
+}
+
+.imagenCambioConvertidor{
+    width: 40px;
+}
+
+.convertir{
+    font-size: 25px;
+    padding: 10px 15px;
+    border: none;
+    background-color:#004aad;
+    color: white;
+    border-radius: 15px;
+}
+
+
+
+.resultadoValor{
+    background-color: aliceblue;
+    padding: 5px 5px 5px 20px;
+    font-size: 30px;
+    font-weight: bold;
+    width: 30%;
+    text-align: left;
+    margin: 10px auto;
+    border-radius: 10px;
+}

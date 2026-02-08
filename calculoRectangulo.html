@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/calculRectanguloCSS.css">
+        <link rel="stylesheet" href="./styles/EnacabezadoSmartCalculator.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+       
+
+    </head>
+    <body>
+
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" id="inicioCasa" href="index.html">Inicio</a></li>
+            
+                        <li><a class="inicio" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="caluloRombo.html">Rombo</a>
+                                    <a class="figuraCirculo" href="calculoCirculo.html">Circulo</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio" href="">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+        </header>
+
+        <div id="tittleRectangulo">
+                    
+            <p id="rectanguloTitulo">Rectangulo</p>
+
+        </div>
+
+        <section class="definicionDelRectangulo">
+            <div class="definicionRectangulo">
+                <img class="imgRectangulo" src="./assets/imagenCuadrado.jpg">
+                <p id="definicion"><strong id="definicionNegrita">Definición: </strong>Figura Geometrica plana que se compone a partir de 4 lados; donde tiene dos pares de lados iguales es decir, <strong id="a"> a = a</strong> y <strong id="b">b = b</strong>. Cuyos angulos internos son rectos (90°).</p>
+
+            </div>
+
+        </section>
+
+        <div class="informacionCalculos">
+
+            <p class="informacion">En este apartado podras calcular el area y el perimetro del <strong id="negritaRectangulo">Rectangulo</strong>. Asi como tambien poder leer una breve Explicación sobre como hacer el calculo.</p>
+            
+        </div>
+
+        <section class="calculosRectangulo">
+
+            <h1>¿Que calculo deceas Realizar?</h1>
+            <button class="botonArea">Area</button>
+            <button class="botonPerimetro">Perimetro</button>
+            <div class="divTexto">
+                <p id="texto"></p>
+            </div>
+            
+            <input type="number" id="valorA" class="inputLadoa" placeholder="lado a =">
+            <input type="number" id="valorB" class="inputLadob" placeholder="lado b =">
+            <button class="calcular">Calcular</button>
+            <p class="resultado">=</p>
+
+            <div class="h33">
+                <h3>Esplicación :</h3>
+            </div>
+            
+
+            <div class="explicacion">
+             
+                <p class="linea1">Ingrese algun valor para calcular</p>
+
+            </div>
+            
+        </section>
+
+        <footer>
+
+            <div class="contenidoFooter">
+
+                <ul>
+                    <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                    <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                   
+                </ul>
+                <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+
+            </div>
+            
+        </footer>
+       
+        <script src="./scripts/calculoRectanguloJS.js"></script>
+        <script src="./scripts/FuncionesFigurasJS.js"></script>
+   
+
+
+
+    </body>
+</html>

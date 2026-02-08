@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/calculoRomboCSS.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+      
+    </head>
+
+    <body>
+
+
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" id="inicioCasa" href="index.html">Inicio</a></li>
+            
+                        <li><a class="inicio" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="caluloRombo.html">Rombo</a>
+                                    <a class="figuraCirculo" href="calculoCirculo.html">Circulo</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio" href="Coversiones.html">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+        </header>
+
+        <section class="definicionDelRombo">
+            <div class="definicionRombo">
+                <p id="titleRombo">Rombo</p>
+                <img class="imgRombo" src="./assets/imagenRombo.jpg">
+                <p id="definicion"><strong id="definicionNegrita">Definición: </strong>Figura Geometrica plana que se compone a partir de 4 lados totalmente iguales. Cuenta con dos diagonales llamadas Diagonal mayor (D) y Diagonal menor (d) y dos pares de angulos de igual valor.</p>
+
+            </div>
+
+        </section>
+
+        <div class="informacionCalculos">
+
+            <p class="informacion">En este apartado podras calcular el area y el perimetro del <strong id="negritaRombo">Rombo</strong>. Asi como tambien poder leer una breve Explicación sobre como hacer el calculo.</p>
+
+        </div>
+
+        <section class="calculosRombo">
+
+            <h1>¿Que calculo deceas Realizar?</h1>
+            <button class="botonArea">Area</button>
+            <button class="botonPerimetro">Perimetro</button>
+            <p class="text"></p>
+            <input class="inputDiagonalMayor" placeholder="Diagonal mayor =">
+            <input class="inputDiagonalMenor" placeholder="Diagonal menor =">
+            <button class="calcular">Calcular</button>
+            <p class="resultado">=</p>
+
+            <div class="h33">
+                <h3>Explicación :</h3>
+            </div>
+
+            <div class="explicacion">
+
+                <p class="linea1">Ingrese algun valor para calcular.</p>
+                <p class="formula1"></p>
+                <p class="linea2"></p>
+                <p class="formula2"></p>
+                <p class="formula3"></p>
+                <p class="linea3"></p>
+                <p class="formula4"></p>
+                <p class="formula5"></p>
+                <p class="formula6"></p>
+                <p class="linea4"></p>
+                              
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <div class="contenidoFooter">
+
+                <ul>
+                    <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                    <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                   
+                </ul>
+                <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+
+            </div>
+            
+        </footer>
+
+        
+        <script src="./scripts/calculoRomboJS.js"></script>
+
+
+
+    </body>
+</html>

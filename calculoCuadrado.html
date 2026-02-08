@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./styles/calculoCuadradoE.css">
+        <link rel="stylesheet" href="./styles/EnacabezadoSmartCalculator.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+
+    </head>
+    <body>
+
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" id="inicioCasa" href="index.html">Inicio</a></li>
+            
+                        <li><a class="inicio" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="caluloRombo.html">Rombo</a>
+                                    <a class="figuraCirculo" href="calculoCirculo.html">Circulo</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio" href="">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+        </header>
+        
+        <div id="tittleCuadrado">
+                    
+            <p id="DFNCIONC">Cuadrado</p>
+
+        </div>
+
+        <section class="definicionDelCuadrado">
+            
+            <div class="definicionCuadrado">
+                         
+                <img class="cuadrado" src="./assets/imagenFiguraCuadrado.png">
+
+                <p id="definicion"><strong id="definicionid">Definición:</strong> Figura geometrica plana que se compone a partir de 4 lados totalmente iguales, cuyos angulos internos son de 90 grados (90°). Cada uno de sus lados son paralelos entre si.</p>
+
+            </div>
+
+        </section>
+
+        <div class="informacionCalculos">
+            <p class="informacion">En este apartado podras calcular el area y el perimetro del <strong id="negritaCuadrado">Cuadrado</strong>. Asi como tambien poder leer una breve Explicación sobre como hacer el calculo.</p>
+        </div>
+
+
+        <section class="calculosCuadrado">
+
+            <p class="pregunta">¿Qué calculo deceas realizar?</p>
+            <button class="botonArea">Area</button>
+            <button class="botonPerimetro">Perimetro</button>
+            
+            <div class="divTexto">
+
+                <p id = "texto"></p>
+
+            </div>
+            
+            <label for="valor"></label>
+            <input  type="number" id="valor" class="numero" placeholder="Ingrese un valor">
+            <button class="calcular">Calcular</button>
+            <p class="resultado">=</p>            
+            <p class="textoInformativoDeExplicacion"></p>
+            
+            <div id="h33">
+                <h3>Explicación :</h3>
+            </div>
+            
+
+            <section class ="explicacion">
+
+                <p class="linea1">Ingrese algún valor para calcular.</p> 
+
+            </section>
+
+        </section>
+
+
+        <footer>
+
+            <div class="contenidoFooter">
+
+                <ul>
+                    <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                    <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                   
+                </ul>
+
+                <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+
+            </div>
+
+        </footer>
+
+        
+
+        <script src="./scripts/calculoCuadradoJS.js"></script>
+        <script src="./scripts/FuncionesFigurasJS.js"></script>
+
+    </body>
+</html>

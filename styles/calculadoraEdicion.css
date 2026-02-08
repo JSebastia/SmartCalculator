@@ -1,0 +1,323 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    padding: 20px 10px 15px 10px;
+    box-shadow: 1px 1px 3px #888888;
+}
+
+.caja{
+    text-align: center;
+}
+
+.logo{
+    display: inline-block;
+    margin: 0 40px 0 0;
+}
+
+.imgLogo{
+    width: 350px;
+}
+
+
+.caja li{
+    margin: 0 30px 0 0;
+    display: inline;
+}
+
+nav{
+    display: inline-block;
+}
+
+.caja a{
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+
+.inicio{
+    text-decoration: none;
+    color: black;
+}
+
+
+nav .inicio{
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 3px #888888;
+}
+
+nav .inicio:hover{
+    
+    background-color: #566573;
+    color: white;
+
+}
+
+
+
+.calculosFiguras{
+    font-size: 23px;
+    border: none;
+    background-color: white;
+    padding: 8px 10px 10px 10px;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.calculosFiguras::after{
+    content: "⮟";
+    padding: 0 0 0 5px;
+}
+
+.calculosFiguras:hover{
+    color: white;
+    cursor: pointer;
+    background-color: #566573;
+
+}
+
+
+.dropdown{
+    display: inline-block;
+    position: relative;
+}
+
+.dropdownContent{
+    text-align: left;
+    display: none;
+    position: absolute;
+    width: 100%;
+    overflow: auto;
+    box-shadow: 0px 0px 5px #888888;
+    background-color: white;
+    border-radius: 0 0 20px 20px;
+  
+}
+
+.dropdown:hover .dropdownContent{
+    display: block;
+
+}
+
+.dropdownContent a{
+    padding: 8px 0 8px 20px;
+    display: block;
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+
+.dropdownContent a:hover{
+
+    color: white;
+    background-color: #808B96;
+}
+
+
+.figuraCuadrado::before{
+    content: "□";
+    font-size: 45px;
+    padding: 0 8px 0 0;
+}
+
+.figuraRectangulo::before{
+    content: "▭";
+    font-size: 30px;
+    padding: 0 8px 0 0;
+
+}
+
+.figuraTriangulo::before{
+    content: "△";
+    font-size: 35px;
+    padding: 0 8px 0 0;
+
+}
+
+.figuraTrapecio::before{
+    content: "⏢";
+    font-size: 35px;
+    padding: 0 8px 0 0;
+
+}
+
+.figuraRombo::before{
+    content: "◇";
+    font-size: 40px;
+    padding: 0 8px 0 0;
+    
+
+}
+
+
+/*Edicion calculadora CSS*/
+.centrarCalculadora{
+    box-shadow: 0px 0px 2px #888888;
+    padding: 10px 10px 0 ;
+    border-radius: 15px;
+}
+.entradaPorUsuario{
+    display: inline-block;
+}
+
+.numeroDeEntrada{
+    font-size: 25px;
+    width: 480px;
+    border: none;
+    text-align: end;
+    background-color: aliceblue;
+    padding: 5px 20px 0 0;
+    border-radius: 15px 15px 0 0;
+    outline: none;
+}
+.operacionCalculada{
+    display: block;
+    font-size: 28px;
+    width: 480px;
+    border: none;
+    text-align: end;
+    background-color: aliceblue;
+    padding: 5px 20px 5px 0;
+    border-radius: 0 0 15px 15px;
+    outline: none;
+    
+}
+
+.operacionCalculada::placeholder{
+    color: black;
+}
+
+
+.fondoBotones{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+.centrarCalculadora{
+    display: inline-block;
+}
+
+
+#numeros{
+    font-size: 30px;
+    border: none;
+    padding: 10px 25px;
+    background-color: white;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 10px;
+}
+#botones{
+    background-color: #ECF0F1;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 10px;
+}
+
+#botonIgual{
+    background-color: #004aad;
+    color: white;
+    box-shadow: 0px 0px 3px #888888;
+    border-radius: 10px;
+}
+.sin{
+    font-size: 28px;
+    border: none;
+    padding: 12px 22.1px 10px 22.1px;
+}
+
+.cos{
+    font-size: 28px;
+    border: none;
+    padding: 12px 18.21px 10px 18.21px;
+}
+
+.tan{
+    font-size: 28px;
+    border: none;
+    padding: 12px 20.53px 10px 20.53px;
+}
+
+.parentesisIz, .parentesisDe{
+    font-size: 30px;
+    border: none;
+    padding: 10px 35px
+}
+
+.elevado{
+    font-size: 28px;
+    border: none;
+    padding: 12px 25.21px 10px 25.21px;
+}
+
+.borrador{
+    border: none;
+    font-size: 28px;
+    padding: 12px 33px 10px 33px;
+}
+
+.punto{
+    border: none;
+    font-size: 28px;
+    padding: 12px 29.455px 10px 29.455px;
+}
+
+.igual{
+    font-size: 30px;
+    border: none;
+    font-weight: bold;
+    padding: 10px 24.58px 10px 24.58px ;
+}
+
+.raizCuadrada{
+    font-size: 25px;
+    border: none;
+    padding: 14px 33.13px 11px;
+    font-weight: bold;
+}
+
+.suma{
+    font-size: 30px;
+    border: none;
+    padding: 10px 30px 10px 30px;
+
+}
+
+.resta{
+    font-size: 30px;
+    border: none;
+    padding: 10px 33.765px 10px;
+}
+
+.division{
+    font-size: 30px;
+    border: none;
+    padding: 10px 30.53px 10px;
+}
+
+.multiplicacion{
+    font-size: 30px;
+    border: none;
+    padding: 10px 31.265px 10px;
+}
+
+.division::before{
+    content: "÷";
+}
+
+th{
+    border: 15px solid white;
+}
+
+td{
+    border: 15px solid white;
+}
+
+/*Centrar calculadora*/
+
+
+

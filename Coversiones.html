@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="./styles/reset.css">
+        <link rel="stylesheet" href="./styles/conversionesCSS.css">
+        <link rel="stylesheet" href="./styles/footerTodoSmartCalculator.css">
+        
+
+    </head>
+    <body>
+        
+        <header>
+            <div class="caja">
+                
+                <div class="logo">
+                    <img class="imgLogo" src="./assets/smartcalculatorLogo.png">
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a  class="inicio" id="inicioCasa" href="index.html">Inicio</a></li>
+            
+                        <li><a class="inicio" href="calculadora.html">Calculadora</a></li>
+                        <li>
+                            <div class="dropdown">
+
+                                <button class="calculosFiguras">Calculos - Figuras</button>
+
+                                <div class="dropdownContent">
+
+                                    <a class="figuraCuadrado" href="calculoCuadrado.html">Cuadrado</a>
+                                    <a class="figuraRectangulo" href="calculoRectangulo.html">Rectangulo</a>
+                                    <a class="figuraTriangulo" href="calculoTriangulo.html">Triangulo</a>
+                                    <a class="figuraTrapecio" href="calculoTrapecio.html">Trapecio</a>
+                                    <a class="figuraRombo" href="caluloRombo.html">Rombo</a>
+                                    <a class="figuraCirculo" href="calculoCirculo.html">Circulo</a>
+
+                                </div>
+                            </div>
+                        </li>
+                        <li><a class="inicio" href="Coversiones.html">Conversiones</a></li>
+                    </ul>
+                </nav>        
+            </div>       
+        </header>
+        <div class="h1Titulo">
+            <h1>¿Que Conversiones deceas realizar?</h1>
+
+        </div>
+       
+
+        <section class="botonesConversiones">
+
+            <div class="filaDeBotones1">
+
+                <button class="gradosCelsius-Fahrenheit">Grados celsius a Fahrenheit</button>
+                      
+                <button class="pulgadas-Centimetros">Pulgadas a Centimetros</button>
+                       
+                <button class="metros-Kilometros">Metros a kilometros</button>
+
+            </div>
+            <div class="filasDeBotones2">
+                <button class="milimetros-Centimetros">Milimetros a Centimetros</button>
+                      
+                <button class="libras-Kilogramos">Libras a Kilogramos</button>
+                       
+                <button class="litros-Gramos">Litros a Gramos</button>
+
+            </div>                       
+           
+        </section>
+
+        <h2>En el siguiente apartado podras usar la calculadora para la Conversion.</h2>
+
+        <section class="calculoConversiones">
+
+            <p class="informacionConvertidor">Seleccione que Conversion decea Calcular.</p>
+            <input class="datoAconvertir" placeholder="Ingrese algún valor =">
+            <button class="cambiarConvertidor"><img class="imagenCambioConvertidor" src="./assets/imagenCambioConvertidor.jpg"></button>
+            <button class="convertir">Convertir</button>
+            
+            <p class="resultadoValor">=</p>
+
+            <div class="explicacionResultado">
+                <p id="title">Explicación :</p>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <div class="contenidoFooter">
+
+                <ul>
+                    <li class="copyright"><p><strong id="hola">&copy</strong> Copyright Smart Calculator - 2022.</p><br><br><br></li>
+                    <li class="imgFooter"><img id="imgLogoFooter" src="./assets/smartcalculatorLogo.png"></li>
+                   
+                </ul>
+                <p id="smart"><strong class="footerDerechos">Smart Software </strong>- todos los derechos reservados.</p>
+
+            </div>
+            
+        </footer>
+
+
+        
+       
+        
+
+        <script src="./scripts/conversionesJS.js"></script>
+    </body>
+</html>
